@@ -23,6 +23,7 @@ Every day's folder includes the puzzle description, the solution code, and a wri
 | Day | Puzzle | Part 1 | Part 2 | Approach |
 |:---:|--------|:------:|:------:|----------|
 | [01](./Day1) | Dusty Shed | [⭐](./Day1/Challange1) | [⭐](./Day1/Challange2) | Frequency counting with a heap |
+| [02](./Day2) | Fulminating Farmland | [⭐](./Day2/Challange1) | [⭐](./Day2/Challange2) | Cycle pointer simulation, greedy reordering by letter counts |
 
 > Update this table after solving each day.
 
